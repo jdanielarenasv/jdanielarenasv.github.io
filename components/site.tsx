@@ -1,6 +1,28 @@
 import Link from 'next/link'
 import { clients, experience, projects, services, site, ui, type Locale, type Project } from '@/lib/content'
 
+const labelEs: Record<string, string> = {
+  'Advisor PWA': 'PWA de la asesora',
+  'Excel / CSV import': 'Importación Excel / CSV',
+  'Domain rules': 'Reglas del negocio',
+  'Next.js web': 'Web en Next.js',
+  'React Native app': 'App en React Native',
+  'MCP server': 'Servidor MCP',
+  Editor: 'Editor',
+  'Agronomist review': 'Revisión del agrónomo',
+  'Public PWA': 'PWA pública',
+  'Client app': 'App de clientas',
+  'Salon app': 'App del salón',
+  'Pre-reservation engine': 'Motor de pre-reserva',
+  'Booking web': 'Web de reservas',
+  'Flutter app': 'App en Flutter',
+  'Local notifications': 'Notificaciones locales',
+  Analytics: 'Analíticas',
+  'Script + voice': 'Guion + voz',
+  Publish: 'Publicación',
+}
+const label = (l: string, locale: Locale) => (locale === 'es' ? labelEs[l] ?? l : l)
+
 export const href = (locale: Locale, path: string) => (locale === 'es' ? `/es${path}` : path)
 
 export function Header({ locale, altHref }: { locale: Locale; altHref?: string }) {
@@ -235,7 +257,7 @@ export function CasePage({ slug, locale }: { slug: string; locale: Locale }) {
               <ol className="flow">
                 {p.architecture.map((a) => (
                   <li key={a.label}>
-                    <b>{a.label}</b>
+                    <b>{label(a.label, locale)}</b>
                     <span>{a.note[locale]}</span>
                   </li>
                 ))}
