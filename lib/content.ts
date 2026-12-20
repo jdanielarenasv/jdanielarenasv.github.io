@@ -30,6 +30,9 @@ export const ui = {
     nav: { work: 'Work', services: 'Services', experience: 'Experience', contact: 'Contact' },
     switchLang: 'Español',
     switchHref: '/es/',
+    status: 'Available for freelance projects and full-time roles',
+    photoAlt: 'Portrait of Daniel Arenas',
+    role: 'Senior Full Stack & AI Engineer',
     heroTitle: 'I design and build AI systems and web products that run in production.',
     heroBody:
       'Senior full stack and AI engineer with 10+ years of experience. I build AI agents, MCP servers, WhatsApp assistants and the web and mobile apps around them, from architecture to deploy.',
@@ -65,6 +68,9 @@ export const ui = {
     nav: { work: 'Proyectos', services: 'Servicios', experience: 'Experiencia', contact: 'Contacto' },
     switchLang: 'English',
     switchHref: '/',
+    status: 'Disponible para proyectos freelance y puestos full time',
+    photoAlt: 'Retrato de Daniel Arenas',
+    role: 'Ingeniero full stack senior y de IA',
     heroTitle: 'Diseño y construyo sistemas con IA y productos web que funcionan en producción.',
     heroBody:
       'Ingeniero full stack senior y de IA con más de 10 años de experiencia. Construyo agentes de IA, servidores MCP, asistentes de WhatsApp y las apps web y móviles que los rodean, desde la arquitectura hasta el despliegue.',

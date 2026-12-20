@@ -84,21 +84,34 @@ export function HomePage({ locale }: { locale: Locale }) {
       <Header locale={locale} />
       <main id="main">
         <section className="hero">
-          <div className="wrap">
-            <h1>{t.heroTitle}</h1>
-            <p className="lead">{t.heroBody}</p>
-            <p className="meta">{t.heroMeta}</p>
-            <div className="actions">
-              <a className="btn primary" href="#work">
-                {t.ctaWork}
-              </a>
-              <a className="btn" href={site.fiverr}>
-                {t.ctaHire}
-              </a>
-              <a className="btn" href={`mailto:${site.email}`}>
-                {t.ctaEmail}
-              </a>
+          <div className="wrap hero-grid">
+            <div>
+              <p className="status">
+                <span className="dot" aria-hidden="true" />
+                {t.status}
+              </p>
+              <h1>{t.heroTitle}</h1>
+              <p className="lead">{t.heroBody}</p>
+              <p className="meta">{t.heroMeta}</p>
+              <div className="actions">
+                <a className="btn primary" href="#work">
+                  {t.ctaWork}
+                </a>
+                <a className="btn ghost" href={site.fiverr}>
+                  {t.ctaHire}
+                </a>
+                <a className="btn ghost" href={`mailto:${site.email}`}>
+                  {t.ctaEmail}
+                </a>
+              </div>
             </div>
+            <figure className="portrait">
+              <img src="/daniel.jpg" alt={t.photoAlt} width={432} height={432} />
+              <figcaption>
+                <b>{site.name}</b>
+                <span>{t.role}</span>
+              </figcaption>
+            </figure>
           </div>
         </section>
 
