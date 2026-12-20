@@ -427,6 +427,18 @@ export const openSource = [
     command: 'npm run chat',
   },
   {
+    name: 'supabase-rls-mcp',
+    url: 'https://github.com/jdanielarenasv/supabase-rls-mcp',
+    image: '/work/supabase-rls-mcp.jpg',
+    size: [1100, 704],
+    imageAlt: { en: 'Diagram of Claude querying Supabase through the MCP server as a real user', es: 'Diagrama de Claude consultando Supabase a través del servidor MCP como un usuario real' },
+    body: {
+      en: 'An MCP server that lets Claude query production data in Supabase as a real user, so Row Level Security decides what the AI can see. Read-only by default, with allowlisted tables and an audit log.',
+      es: 'Un servidor MCP que deja a Claude consultar datos de producción en Supabase como un usuario real, así el RLS decide qué puede ver la IA. Solo lectura por defecto, con tablas permitidas y registro de auditoría.',
+    },
+    command: 'npx github:jdanielarenasv/supabase-rls-mcp init',
+  },
+  {
     name: 'vibe-audit',
     url: 'https://github.com/jdanielarenasv/vibe-audit',
     image: '/work/vibe-audit.jpg',
