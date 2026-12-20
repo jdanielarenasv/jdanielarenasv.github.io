@@ -50,7 +50,6 @@ export const ui = {
     from: 'from',
     viewGig: 'View on Fiverr',
     ossTitle: 'Open source',
-    ossBody: 'vibe-audit finds the security holes AI coding tools leave in Lovable, Bolt, Supabase and Next.js apps: exposed keys, tables without Row Level Security, policies open to everyone and the Next.js middleware bypass. It runs locally with one command.',
     ossLink: 'See it on GitHub',
     experienceTitle: 'Experience',
     contactTitle: 'Have a project or a role in mind?',
@@ -91,7 +90,6 @@ export const ui = {
     from: 'desde',
     viewGig: 'Ver en Fiverr',
     ossTitle: 'Código abierto',
-    ossBody: 'vibe-audit encuentra los huecos de seguridad que dejan las herramientas de IA en apps hechas con Lovable, Bolt, Supabase y Next.js: claves expuestas, tablas sin Row Level Security, políticas abiertas a todos y el bypass del middleware de Next.js. Corre en tu máquina con un solo comando.',
     ossLink: 'Ver en GitHub',
     experienceTitle: 'Experiencia',
     contactTitle: '¿Tienes un proyecto o un puesto en mente?',
@@ -412,6 +410,33 @@ export const projects: Project[] = [
       { value: '21,000+', label: { en: 'views on Facebook', es: 'vistas en Facebook' } },
       { value: '44', label: { en: 'new YouTube subscribers', es: 'nuevos suscriptores en YouTube' } },
     ],
+  },
+]
+
+export const openSource = [
+  {
+    name: 'whatsapp-ai-agent',
+    url: 'https://github.com/jdanielarenasv/whatsapp-ai-agent',
+    image: '/work/whatsapp-ai-agent.jpg',
+    size: [1100, 698],
+    imageAlt: { en: 'Example conversation with the WhatsApp agent and its tool calls', es: 'Conversación de ejemplo con el agente de WhatsApp y sus llamadas a herramientas' },
+    body: {
+      en: 'A WhatsApp assistant built with Claude. It answers customers, books real appointments against opening hours, understands voice notes and photos, and hands the chat to a person when it should.',
+      es: 'Un asistente de WhatsApp hecho con Claude. Atiende clientes, agenda citas reales según el horario, entiende notas de voz y fotos, y pasa la conversación a una persona cuando corresponde.',
+    },
+    command: 'npm run chat',
+  },
+  {
+    name: 'vibe-audit',
+    url: 'https://github.com/jdanielarenasv/vibe-audit',
+    image: '/work/vibe-audit.jpg',
+    size: [1100, 900],
+    imageAlt: { en: 'vibe-audit report in a terminal', es: 'Reporte de vibe-audit en una terminal' },
+    body: {
+      en: 'Finds the security holes AI coding tools leave in Lovable, Bolt, Supabase and Next.js apps: exposed keys, tables without Row Level Security, policies open to everyone and the Next.js middleware bypass.',
+      es: 'Encuentra los huecos de seguridad que dejan las herramientas de IA en apps hechas con Lovable, Bolt, Supabase y Next.js: claves expuestas, tablas sin Row Level Security, políticas abiertas a todos y el bypass del middleware de Next.js.',
+    },
+    command: 'npx github:jdanielarenasv/vibe-audit ./my-app',
   },
 ]
 

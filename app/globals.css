@@ -193,8 +193,11 @@ ul { margin: 0; padding: 0; }
 
 /* Open source */
 .oss { background: #e9ece9; }
+.oss-list { display: grid; gap: clamp(48px, 7vw, 88px); }
 .oss-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
-.oss h2 { font-size: clamp(30px, 3.6vw, 44px); margin-bottom: 16px; }
+.oss h3 { font-size: clamp(22px, 2.4vw, 28px); margin: 0 0 12px; }
+.oss h3 a { color: var(--basalt); text-decoration: none; }
+.oss h3 a:hover { color: var(--sky); }
 .oss p { max-width: 52ch; color: var(--basalt); }
 .oss pre { margin: 22px 0 18px; background: var(--basalt); color: #f3f4f1; padding: 14px 18px; border-radius: 6px; overflow-x: auto; font-size: 14px; }
 .oss-shot img { display: block; width: 100%; height: auto; border-radius: 10px; }

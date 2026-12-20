@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { clients, experience, projects, services, site, ui, type Locale, type Project } from '@/lib/content'
+import { clients, experience, openSource, projects, services, site, ui, type Locale, type Project } from '@/lib/content'
 
 const labelEs: Record<string, string> = {
   'Advisor PWA': 'PWA de la asesora',
@@ -141,18 +141,29 @@ export function HomePage({ locale }: { locale: Locale }) {
         </section>
 
         <section className="section oss" id="open-source">
-          <div className="wrap oss-grid">
-            <div>
+          <div className="wrap">
+            <div className="section-head">
               <h2>{t.ossTitle}</h2>
-              <p>{t.ossBody}</p>
-              <pre>
-                <code>npx github:jdanielarenasv/vibe-audit ./my-app</code>
-              </pre>
-              <a href="https://github.com/jdanielarenasv/vibe-audit">{t.ossLink}</a>
             </div>
-            <a href="https://github.com/jdanielarenasv/vibe-audit" className="oss-shot">
-              <img src="/work/vibe-audit.jpg" alt="vibe-audit report in a terminal" width={1100} height={900} loading="lazy" />
-            </a>
+            <div className="oss-list">
+              {openSource.map((o) => (
+                <article className="oss-grid" key={o.name}>
+                  <div>
+                    <h3>
+                      <a href={o.url}>{o.name}</a>
+                    </h3>
+                    <p>{o.body[locale]}</p>
+                    <pre>
+                      <code>{o.command}</code>
+                    </pre>
+                    <a href={o.url}>{t.ossLink}</a>
+                  </div>
+                  <a href={o.url} className="oss-shot">
+                    <img src={o.image} alt={o.imageAlt[locale]} width={o.size[0]} height={o.size[1]} loading="lazy" />
+                  </a>
+                </article>
+              ))}
+            </div>
           </div>
         </section>
 
