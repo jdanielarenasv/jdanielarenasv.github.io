@@ -146,11 +146,11 @@ export function HomePage({ locale }: { locale: Locale }) {
               <h2>{t.ossTitle}</h2>
               <p>{t.ossBody}</p>
               <pre>
-                <code>npx github:cliffdaniel/vibe-audit ./my-app</code>
+                <code>npx github:jdanielarenasv/vibe-audit ./my-app</code>
               </pre>
-              <a href="https://github.com/cliffdaniel/vibe-audit">{t.ossLink}</a>
+              <a href="https://github.com/jdanielarenasv/vibe-audit">{t.ossLink}</a>
             </div>
-            <a href="https://github.com/cliffdaniel/vibe-audit" className="oss-shot">
+            <a href="https://github.com/jdanielarenasv/vibe-audit" className="oss-shot">
               <img src="/work/vibe-audit.jpg" alt="vibe-audit report in a terminal" width={1100} height={900} loading="lazy" />
             </a>
           </div>

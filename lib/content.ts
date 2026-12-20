@@ -21,7 +21,7 @@ export type Project = {
 export const site = {
   name: 'Daniel Arenas',
   email: 'jdaniel.arenas@gmail.com',
-  github: 'https://github.com/cliffdaniel',
+  github: 'https://github.com/jdanielarenasv',
   fiverr: 'https://www.fiverr.com/danielarenas675',
 }
 

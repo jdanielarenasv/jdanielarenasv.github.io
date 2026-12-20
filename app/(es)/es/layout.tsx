@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import '../../globals.css'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://cliffdaniel.github.io'),
+  metadataBase: new URL('https://jdanielarenasv.github.io'),
   title: 'Daniel Arenas, ingeniero full stack senior y de IA',
   description:
     'Portafolio de Daniel Arenas: agentes de IA, servidores MCP, asistentes de WhatsApp y productos web y móviles con React, Next.js, Node.js y Supabase.',

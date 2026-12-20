@@ -1,6 +1,6 @@
 # Daniel Arenas, portfolio
 
-Live at **https://cliffdaniel.github.io** (English) and **https://cliffdaniel.github.io/es/** (Spanish).
+Live at **https://jdanielarenasv.github.io** (English) and **https://jdanielarenasv.github.io/es/** (Spanish).
 
 Senior Full Stack & AI Engineer. Case studies of AI agents, MCP servers, WhatsApp assistants and web and mobile products.
 
